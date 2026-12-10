@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Huayi Guo (郭桦宜)
+# Hi, I'm Huayi Guo
 
 **AI Algorithm & Application Engineer**
 
